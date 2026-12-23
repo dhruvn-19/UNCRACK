@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UNCRACK: a Free Password Generator and Password Strength checker by Dhruvn.">
+    <title>UNCRACK - Password Generator & Checker v.! </title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>UNCRACK</h1>
+        <p class="subtitle">PASSWORD GENERATOR & CHECKER - v.!</p>
+        <p class="author">
+            Developed by
+            <a href="https://github.com/dhruvn-19" target="_blank" rel="noopener noreferrer">Dhruvn</a>
+        </p>
+        
+        <div class="output">
+            <input type="text" id="password" readonly>
+        </div>
+        
+        <!-- Length -->
+
+        <div class="length-section">
+            <label for="length">
+                Length: <span id="length-value">16</span>
+            </label>
+            <input type="range" id="length" min="1" max="16" value="16">
+
+            <div class="quick-buttons">
+                <button type="button" class="quick" data-length="8">8</button>
+                <button type="button" class="quick" data-length="15">16</button>
+            </div>
+        </div>
+        
+        <div class="options">
+            <label>
+                <input type="checkbox" id="numbers" checked>
+                Include Numbers
+            </label>
+
+            <label>
+                <input type="checkbox" id="symbols" checked>
+                Include Symbols
+            </label>
+        </div>
+
+        <button id="generate">Generate</button>
+        <button id="copy">Copy</button>
+        
+        <div class="checker">
+            <h2>Check Your Password Strength</h2>
+            <input type="password" id="check-input" placeholder="Type a password to check" autocomplete="off">
+            <meter id="strength-meter" min="0" max="6" low="3" high="4" optimum="6" value="0"></meter>
+            <p>STRENGTH : <span id="strength-text">-</span></p>
+
+
+        </div>
+    
+
+
+
+        <script src="script.js"></script>
+    </div>
+
+</body>
+</html>
